@@ -1,0 +1,2 @@
+# SosyalYasam
+Sosyal Yaşam Platformu 
